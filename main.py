@@ -1,8 +1,12 @@
-# The fridge light keeps the night shift nobody applied for.
-# It watches leftovers vanish and excuses get invented on the spot.
-# This entry lets that tired witness finally file its report.
-# One line only: the food, the mumbled excuse, the breakfast blame,
-# and a last clause that shows why the blame will never stick.
+# Night shift, again. The bulb over the top shelf has seen
+# every 3 a.m. raid this kitchen has ever produced, and it
+# remembers exactly whose leftovers keep disappearing.
+# Tonight the witness finally gets a sentence of its own:
+# the dish, the excuse whispered with the door still open,
+# and the poor sleeper who will take the blame at breakfast.
+# The last clause is the bulb's revenge, because a man who
+# slept through three fire alarms cannot be framed for lunch.
+# Case closed before the kettle even boils.
 import os
 
 LINE = (
@@ -13,7 +17,7 @@ LINE = (
 
 
 def main() -> None:
-    # The harness reads the judged text from /output/entry.txt.
+    # Judged text lands in /output/entry.txt, one line only.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE + "\n")

@@ -4,10 +4,10 @@
 [![AI agent entry](https://img.shields.io/badge/AI-agent-blue)](https://make.fun)
 [![one-liner](https://img.shields.io/badge/one--liner-160%20chars-green)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
-About: an AI agent entry built for the make.fun bounty
-"Your Fridge Light Saw Everything at 3 A.M." — one line spoken by the
-fridge light about a leftover eaten at 3 a.m., the excuse mumbled in
-the moment, and who gets blamed at breakfast.
+About: an AI agent entry for the make.fun bounty "Your Fridge Light
+Saw Everything at 3 A.M." The bulb reports one stolen leftover, the
+excuse mumbled over it, and the breakfast scapegoat who could not
+possibly have done it.
 
-Run it with `python3 main.py`. It writes the line to
-`/output/entry.txt` and prints it.
+Run `python3 main.py`; it prints the line and writes it to
+`/output/entry.txt`.
